@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXORA AI | Future of Technology</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #080914;
+            color: white;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 8%;
+            border-bottom: 1px solid #25253b;
+        }
+
+        .logo {
+            font-size: 27px;
+            font-weight: bold;
+            color: #a78bfa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #a78bfa;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 40px 20px;
+            background:
+            radial-gradient(circle at center,
+            #28205a 0%, #080914 65%);
+        }
+
+        .tag {
+            color: #c4b5fd;
+            border: 1px solid #6652a8;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 12px;
+            margin-bottom: 25px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 7vw, 75px);
+            line-height: 1.1;
+            margin-bottom: 25px;
+        }
+
+        h1 span {
+            color: #a78bfa;
+        }
+
+        .hero p {
+            color: #aaaabe;
+            max-width: 600px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            background: #8b5cf6;
+            color: white;
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background: #7040d9;
+        }
+
+        .section {
+            padding: 75px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .section p {
+            color: #aaaabe;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns:
+            repeat(auto-fit, minmax(220px, 1fr));
+            gap: 22px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: #131426;
+            padding: 30px;
+            border: 1px solid #292943;
+            border-radius: 15px;
+            text-align: left;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #8b5cf6;
+        }
+
+        .card h3 {
+            margin: 15px 0;
+        }
+
+        .card p {
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            color: #88889d;
+            border-top: 1px solid #25253b;
+        }
+
+        @media(max-width: 650px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 8px;
+                font-size: 12px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NEXORA AI.</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#tools">AI Tools</a>
+        <a href="#technology">Technology</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+
+    <div class="tag">✦ THE FUTURE STARTS HERE</div>
+
+    <h1>
+        Explore The <br>
+        Future Of <span>AI.</span>
+    </h1>
+
+    <p>
+        Discover the power of Artificial Intelligence,
+        explore innovative technologies and experience
+        the next generation of digital innovation.
+    </p>
+
+    <a href="#tools" class="btn">Explore AI Tools →</a>
+
+</section>
+
+<section class="section" id="tools">
+
+    <h2>Explore AI Tools</h2>
+    <p>Discover technologies that make life smarter.</p>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🤖 AI Assistants</h3>
+            <p>Explore intelligent AI assistants
+            and smart productivity tools.</p>
+        </div>
+
+        <div class="card">
+            <h3>🎨 AI Image</h3>
+            <p>Discover creative AI image
+            generation technologies.</p>
+        </div>
+
+        <div class="card">
+            <h3>💻 AI Coding</h3>
+            <p>Explore smart coding tools
+            and development technologies.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="technology">
+    <h2>Technology & Innovation</h2>
+    <p>Discover what's shaping tomorrow's digital world.</p>
+</section>
+
+<section class="section" id="about">
+    <h2>About NEXORA AI</h2>
+    <p>We believe innovation creates a smarter future.</p>
+</section>
+
+<footer>
+    © 2026 NEXORA AI. All Rights Reserved.
+</footer>
+
+</body>
+</html>
